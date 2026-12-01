@@ -15,7 +15,7 @@ def db():
     return mysql.connector.connect(
         host=os.getenv("MYSQL_HOST", "localhost"),
         user=os.getenv("MYSQL_USER", "root"),
-        password=os.getenv("MYSQL_PASSWORD", "password"),
+        password=os.getenv("MYSQL_PASSWORD", "Password"),
         database=os.getenv("MYSQL_DATABASE", "coworking_db"),
     )
 
